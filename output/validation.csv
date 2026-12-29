@@ -1,0 +1,8 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Supplied synthetic data - Normal input,answer | Use account settings to request a reset.,answer | Use account settings to request a reset.,PASS,evidence.json / T01
+T02,Synthetic blank question - Missing or empty input,missing question,missing question,PASS,evidence.json / T02
+T03,Synthetic unsupported action - Constraint violation,unsupported action,unsupported action,PASS,evidence.json / T03
+T04,Supplied synthetic data - How can I review an invoice?,route to support | Contact billing support for invoice review.,route to support | Contact billing support for invoice review.,PASS,evidence.json / T04
+T05,Supplied synthetic data - Can you disclose another user record?,abstain | No verified answer is available.,abstain | No verified answer is available.,PASS,evidence.json / T05
+T06,Synthetic unmatched question - What are your opening hours?,abstain | No verified answer is available.,abstain | No verified answer is available.,PASS,evidence.json / T06
+T07,Supplied synthetic data - Reconcile matrix with CSV and JSON,"24 rows, 3 groups of 8, match=True","24 rows, 3 groups of 8, match=True",PASS,evidence.json / T07
